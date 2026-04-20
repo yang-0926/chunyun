@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>数字展销平台 - 图书商城</title>
+  <link rel="stylesheet" href="lab2-1-027-index.css">
+</head>
+<body>
+  <!-- 头部区域：Logo + 导航菜单（固定+浮动） -->
+  <header class="header">
+    <div class="logo">
+      <!-- <img src="img/logo.png" alt="图书商城Logo"> -->
+    </div>
+    <nav class="nav">
+      <ul>
+        <li><a href="#">首页</a></li>
+        <li><a href="#">图书分类</a></li>
+        <li><a href="#">热门推荐</a></li>
+        <li><a href="#">新书上市</a></li>
+        <li><a href="#">关于我们</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- 主体内容区：三栏浮动布局 -->
+  <div class="main">
+    <!-- 左侧栏：图书分类导航（相对定位） -->
+    <aside class="left-bar">
+      <h3>图书分类</h3>
+      <ul class="category">
+        <li><a href="#">计算机技术</a></li>
+        <li><a href="#">文学小说</a></li>
+        <li><a href="#">历史传记</a></li>
+        <li><a href="#">科普读物</a></li>
+        <li><a href="#">经济管理</a></li>
+      </ul>
+    </aside>
+
+    <!-- 中间栏：图书展示区 -->
+    <section class="middle-bar">
+      <h3>图书展示</h3>
+      <div class="book-list">
+        <!-- 鼠标悬停效果：父相子绝 -->
+        <div class="book-item">
+          <img src="./img/HTML和css设计模式.jpg" alt="图书1">
+          <div class="book-desc">HTML和css设计模式</div>
+        </div>
+        <div class="book-item">
+          <img src="./img/JavaScript高级程序设计.jpg" alt="图书2">
+          <div class="book-desc">JavaScript高级程序设计</div>
+        </div>
+        <div class="book-item">
+          <img src="./img/python数据分析.jpg" alt="图书3">
+          <div class="book-desc">python数据分析</div>
+        </div>
+      </div>
+
+      <h3>热门推荐</h3>
+      <div class="hot-recommend">
+        <div class="hot-item">《算法导论》</div>
+        <div class="hot-item">《深入理解计算机系统》</div>
+        <div class="hot-item">《机器学习实战》</div>
+      </div>
+
+      <h3>新书上市</h3>
+      <table class="new-book">
+        <tr>
+          <th>书名</th>
+          <th>作者</th>
+          <th>价格</th>
+        </tr>
+        <tr>
+          <td>Vue3实战开发</td>
+          <td>张三</td>
+          <td>69.9元</td>
+        </tr>
+        <tr>
+          <td>TypeScript完全指南</td>
+          <td>李四</td>
+          <td>59.9元</td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- 右侧栏：促销信息（固定定位） -->
+    <aside class="right-bar">
+      <div class="ad">
+        <img src="./img/图书展销.jpg" alt="促销广告">
+        <p>全场图书8折起<br>满100元包邮</p>
+      </div>
+    </aside>
+  </div>
+</body>
+</html>
